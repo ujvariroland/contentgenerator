@@ -1,31 +1,4 @@
 {
-  "2026-09-23": [
-    {
-      "en": "Jack Draper ends his 2026 season due to a long-term arm injury, aiming for a January 2027 return",
-      "hu": "Jack Draper egy hosszan húzódó karsérülés miatt lezárta a 2026-os szezonját, 2027 januári visszatérést tervez",
-      "source_url": "https://www.atptour.com/en/news/draper-announcement-september-2026"
-    },
-    {
-      "en": "Zverev has narrowed the ATP rankings gap on world No. 1 Sinner to 1,810 points after his US Open title",
-      "hu": "Zverev az US Open-győzelmével 1810 pontra zárkózott fel az ATP-világranglista élén álló Sinnerhez",
-      "source_url": "https://www.atptour.com/en/news/sinner-zverev-no-1-battle-september-2026"
-    },
-    {
-      "en": "Billie Jean King Cup Finals in Shenzhen: defending champions Italy and hosts-slayer Czechia are already through to the semifinals; today's quarterfinals are Spain vs. Kazakhstan and Ukraine vs. Belgium",
-      "hu": "A Billie Jean King Kupa döntőjében Sencsenben a címvédő Olaszország és Csehország már az elődöntőben van; a mai negyeddöntők: Spanyolország-Kazahsztán és Ukrajna-Belgium",
-      "source_url": "https://en.wikipedia.org/wiki/2026_Billie_Jean_King_Cup_finals"
-    },
-    {
-      "en": "ATP's China swing continues as the Chengdu Open and Hangzhou Open both get underway today",
-      "hu": "Folytatódik az ATP kínai szezonja: ma rajtol a Csengtu Open és a Hangcsou Open is",
-      "source_url": "https://www.atptour.com/en/news/chengdu-atp-250-2026-history-draw-schedule"
-    },
-    {
-      "en": "No. 3 seed Alex Eala makes her Singapore Open main-draw debut today, facing Tatiana Prozorova in the round of 16",
-      "hu": "A 3. kiemelt Alex Eala ma mutatkozik be a szingapúri főtáblán, a legjobb 16 közé jutásért Tatiana Prozorovával játszik",
-      "source_url": "https://www.spin.ph/tennis/no-3-seed-alex-eala-straight-to-round-of-16-at-singapore-open-a5019-20260919"
-    }
-  ],
   "2026-09-24": [
     {
       "en": "The Laver Cup begins Friday at London's O2 Arena, with Carlos Alcaraz and Alexander Zverev teaming up for Team Europe against a Team World lineup missing both US Open finalist Ben Shelton and world No. 1 Jannik Sinner",
@@ -792,6 +765,28 @@
       "en": "The WTA 500 Ningbo Open quarterfinal lineup is set: Leylah Fernandez will face Ekaterina Alexandrova, and Sara Bejlek takes on Marie Bouzkova, with both last-eight matches scheduled for Friday",
       "hu": "Kialakult a WTA 500-as szintű Ningbo Open negyeddöntős párosítása: Leylah Fernandez Jekatarina Alekszandrovával, Sara Bejlek pedig Marie Bouzkovával csap össze – mindkét negyeddöntőt péntekre írták ki",
       "source_url": "https://www.wtatennis.com/tournaments/2092/ningbo/2026/draws"
+    }
+  ],
+  "2026-12-01": [
+    {
+      "en": "Italy beat Spain 2-1 in Bologna to win a record fourth consecutive Davis Cup title — the first nation to do it since the USA's run from 1968-72 — with Lorenzo Musetti and Andrea Vavassori sealing it by beating Carlos Alcaraz and Marcel Granollers 6-2, 7-5 in the decisive doubles rubber",
+      "hu": "Olaszország 2-1-re győzött Spanyolország ellen Bolognában, és rekordot jelentő, negyedik egymást követő Davis-kupa-győzelmét ünnepelhette — ezt a sorozatot legutóbb az amerikaiak hozták össze 1968 és 1972 között —, miután Lorenzo Musetti és Andrea Vavassori a döntő páros meccsen 6:2, 7:5-re legyőzte Carlos Alcarazt és Marcel Granollerst",
+      "source_url": "https://www.tennismajors.com/others-news/davis-cup-news/breaking-news-italy-beat-spain-to-win-fourth-consecutive-davis-cup-title-868002.html"
+    },
+    {
+      "en": "Jannik Sinner underwent knee surgery in Finland in late November and will miss the 2027 Australian Open, with an independent leading surgeon estimating his recovery could take four to six months",
+      "hu": "Jannik Sinner november végén Finnországban térdműtéten esett át, és így biztosan kihagyja a 2027-es Australian Opent — egy független, vezető sebész szerint a felépülése négy-hat hónapot is igénybe vehet",
+      "source_url": "https://www.espn.com/tennis/story/_/id/50599895/jannik-sinner-missing-2027-australian-open-rehab-knee"
+    },
+    {
+      "en": "18-year-old Mirra Andreeva won the WTA Finals on her tournament debut without dropping a set, beating Elina Svitolina 7-5, 6-3 in Indian Wells (the event moved there from Riyadh) to become the youngest WTA Finals champion since Maria Sharapova in 2004",
+      "hu": "A 18 éves Mirra Andreeva első WTA Finals-szereplésén egyetlen szettet sem veszítve nyerte meg a tornát: a döntőben 7:5, 6:3-ra győzte le Elina Svitolinát Indian Wellsben (ahova a viadalt Rijádból helyezték át), így 2004 óta, Maria Sharapova után ő lett a legfiatalabb WTA Finals-győztes",
+      "source_url": "https://www.wtatennis.com/news/4609625/back-among-the-elite-svitolina-ends-season-as-fage-wta-finals-runner-up"
+    },
+    {
+      "en": "Elena Rybakina secured her first career year-end world No. 1 ranking, becoming the first player — man or woman — representing Kazakhstan to finish a season on top of the rankings",
+      "hu": "Elena Rybakina biztosította be pályafutása első év végi világelső helyét, így ő lett az első kazah játékos — férfiak és nők között egyaránt —, aki szezonvégi világelsőként zárt",
+      "source_url": "https://www.wtatennis.com/news/4600952/elena-rybakina-celebrates-first-wta-year-end-no-1-ranking-presented-by-pif"
     }
   ]
 }

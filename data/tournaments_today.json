@@ -1,40 +1,40 @@
 {
-  "date": "2026-10-22",
+  "date": "2026-12-01",
   "tournaments": [
     {
-      "name": "Almaty Open",
-      "city": "Almaty",
-      "country": "KZ",
-      "surface": "hard",
-      "indoor": true
+      "name": "Quito Open (WTA 125)",
+      "city": "Quito",
+      "country": "EC",
+      "surface": "clay",
+      "indoor": false
     },
     {
-      "name": "European Open",
-      "city": "Brussels",
-      "country": "BE",
-      "surface": "hard",
-      "indoor": true
+      "name": "Bogota Challenger",
+      "city": "Bogota",
+      "country": "CO",
+      "surface": "clay",
+      "indoor": false
     },
     {
-      "name": "Grand Prix Auvergne-Rhone-Alpes",
-      "city": "Lyon",
-      "country": "FR",
-      "surface": "hard",
-      "indoor": true
-    },
-    {
-      "name": "Ningbo Open",
-      "city": "Ningbo",
-      "country": "CN",
+      "name": "Hersonissos Challenger",
+      "city": "Hersonissos",
+      "country": "GR",
       "surface": "hard",
       "indoor": false
     },
     {
-      "name": "Kinoshita Group Japan Open",
-      "city": "Osaka",
-      "country": "JP",
+      "name": "Chisinau Challenger",
+      "city": "Chisinau",
+      "country": "MD",
       "surface": "hard",
-      "indoor": false
+      "indoor": true
+    },
+    {
+      "name": "Trnava Challenger",
+      "city": "Trnava",
+      "country": "SK",
+      "surface": "hard",
+      "indoor": true
     }
   ]
 }
