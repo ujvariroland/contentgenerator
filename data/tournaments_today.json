@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "tournaments": [
     {
       "name": "Quito Open (WTA 125)",
@@ -7,34 +7,6 @@
       "country": "EC",
       "surface": "clay",
       "indoor": false
-    },
-    {
-      "name": "Bogota Challenger",
-      "city": "Bogota",
-      "country": "CO",
-      "surface": "clay",
-      "indoor": false
-    },
-    {
-      "name": "Hersonissos Challenger",
-      "city": "Hersonissos",
-      "country": "GR",
-      "surface": "hard",
-      "indoor": false
-    },
-    {
-      "name": "Chisinau Challenger",
-      "city": "Chisinau",
-      "country": "MD",
-      "surface": "hard",
-      "indoor": true
-    },
-    {
-      "name": "Trnava Challenger",
-      "city": "Trnava",
-      "country": "SK",
-      "surface": "hard",
-      "indoor": true
     }
   ]
 }
