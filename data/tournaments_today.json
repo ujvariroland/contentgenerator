@@ -1,12 +1,4 @@
 {
-  "date": "2026-12-02",
-  "tournaments": [
-    {
-      "name": "Quito Open (WTA 125)",
-      "city": "Quito",
-      "country": "EC",
-      "surface": "clay",
-      "indoor": false
-    }
-  ]
+  "date": "2026-12-03",
+  "tournaments": []
 }
