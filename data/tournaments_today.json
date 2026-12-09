@@ -1,4 +1,12 @@
 {
-  "date": "2026-12-08",
-  "tournaments": []
+  "date": "2026-12-09",
+  "tournaments": [
+    {
+      "name": "Next Gen ATP Finals",
+      "city": "Reggio Calabria",
+      "country": "IT",
+      "surface": "hard",
+      "indoor": true
+    }
+  ]
 }
